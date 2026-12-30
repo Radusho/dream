@@ -1,0 +1,29 @@
+AI odporucania:
+https://www.google.com/search?q=najlepsie+epg+xml+zdroje+pre+slovenske+a+ceske+televizie&rlz=1C1CHZN_skSK920SK920&sourceid=chrome&ie=UTF-8&amc=1&udm=50&aep=42&cud=0&source=chrome.crn.rb&mstk=AUtExfBzM6BUHhNBr-qKpqy39D1NBgbZ3pIOybc33R2JUVblhPODUIZoh0v9QJ_kZw1k29O6u2BZsVPI0VDOe6n5y0YxONBVQJ-MZdqBNYdqD-UVFBampD2u-pMXbD1mj4iMN7ntA3QHepm7CYXGQ19k2yDnaQxEwpdtzl4&csuir=1&mtid=TGU1a9HTO8mEwPAP06-88QQ
+
+Uprednostni formát .xml.gz. Komprimované súbory sa sťahujú oveľa rýchlejšie a šetria pamäť v TV boxoch.
+
+1. Priame bezplatné XML zdroje (najjednoduchšie riešenie)
+
+Tieto odkazy stačí vložiť priamo do nastavení EPG v aplikácii.
+• EPGShare01. Jeden z najstabilnejších komunitných zdrojov s pravidelnou dennou aktualizáciou a bohatým pokrytím.
+	• Slovensko: https://epgshare01.online
+	• Česko: https://epgshare01.online
+
+• EPG.lat (cez IPTV Guide). Veľmi presný a rýchly bezplatný zdroj s podporou komprimovaného formátu .xml.gz.
+	• Slovensko: https://epg.lat/files/sk.xml.gz
+	• Česko: https://epg.lat/files/cz.xml.gz
+
+• IPTV-EPG.org. Ponúka samostatné balíky rozdelené podľa krajín vrátane lôg staníc, aktualizované každých pár hodín.
+	• Prehľad súborov pre SK a CZ nájdeš priamo na webe IPTV-EPG.org.
+https://iptv-epg.org/guides
+
+• Open-EPG. Dobrá záložná alternatíva s verejnými .xml.gz odkazmi rozdelenými podľa štátov dostupná na stránke Open-EPG.
+https://www.open-epg.com/app/guides.php
+
+
+3. Nástroje na párovanie staníc (ak nesedia ID)
+
+Častým problémom je, že názvy tvg-id v M3U playliste nesedia s ID v EPG súbore. Vtedy pomôžu editory:
+• m3u4u.com. Bezplatný webový editor, v ktorom si nahráš svoj playlist a manuálne alebo automaticky k nemu priradíš presné EPG dáta.
+• IPTV Editor. Platený, no používateľsky veľmi prívetivý nástroj, ktorý má v databáze predpripravené dáta pre stovky slovenských a českých staníc vrátane rýchleho automatického párovania.
