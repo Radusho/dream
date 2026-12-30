@@ -10,7 +10,7 @@ http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8
 http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
 #EXTINF:0 tvg-name="Markíza" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/markiza-sk.png" tvg-id="Markiza.sk" tvg-country="SK" group-title="Slovakia",Markíza
 https://cdnsk003.panaccess.com/local/Markiza/index.m3u8
-#EXTINF:0 tvg-name="Klasik" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/markiza-sk.png" tvg-country="SK" group-title="Slovakia",Klasik
+#EXTINF:0 tvg-name="Markíza Klasik" tvg-logo="https://sledovanietv.sk/cache/logos256/markiza_klasik.png" tvg-id="MarkizaKlasik.sk" tvg-country="SK" group-title="Slovakia",Markíza Klasik
 https://cdnsk003.panaccess.com/local/Markiza_Klasik/index.m3u8
 #EXTINF:0 tvg-name="HBO 2 (Poland) (1080p)" tvg-logo="https://i.imgur.com/2e3muOJ.png" tvg-id="HBO2.pl" tvg-country="PL" group-title="Poland",HBO 2 (Poland) (1080p)
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
@@ -83,3 +83,7 @@ https://sktv.mxnticek.eu/new/stream.php?ch=%C5%A0port
 http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 #EXTINF:0 tvg-name="ČT art" tvg-logo="https://i.imgur.com/aNghU1z.png" tvg-id="CTart.cz" tvg-country="CZ" group-title="Czech Republic",ČT art
 https://sktv-forwarders.7m.pl/get.php?x=CTart
+#EXTINF:0 tvg-name="National Geographic Wild" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-id="NationalGeographicWild.cz" tvg-country="CZ" group-title="Czech Republic",National Geographic Wild
+http://88.212.15.50/live/test_ngc/playlist.m3u8
+#EXTINF:0 tvg-name="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" tvg-id="NationalGeographic.cz" tvg-country="CZ" group-title="Czech Republic",National Geographic
+http://88.212.15.50/live/test_ngc/playlist.m3u8
