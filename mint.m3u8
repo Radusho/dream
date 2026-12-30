@@ -77,7 +77,7 @@ https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3AO
 https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20Live
 #EXTINF:0 tvg-name="NR SR" tvg-logo="https://i.imgur.com/hsJsu3I.png" tvg-country="SK" tvg-id="TVNRSR.sk" group-title="Slovakia",NR SR
 https://n11.stv.livebox.sk/stv-tv/stv4.stream/playlist.m3u8
-#EXTINF:0 tvg-name="Šport" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/rtvs-sport-sk.png" tvg-id="RTVSSport.sk" tvg-chno="16" tvg-country="SK" group-title="Slovakia",STVR Šport
+#EXTINF:0 tvg-name="Šport" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/rtvs-sport-sk.png" tvg-id="RTVSSport.sk" tvg-country="SK" group-title="Slovakia",STVR Šport
 https://sktv.mxnticek.eu/new/stream.php?ch=%C5%A0port
 #EXTINF:0 tvg-name="ČT sport" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png" tvg-id="CTSport.cz" tvg-country="CZ" group-title="Czech Republic",ČT sport
 http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
