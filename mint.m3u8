@@ -40,7 +40,8 @@ https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
 https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
 #EXTINF:0 tvg-name="HLN" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/HLN_2023.webp/960px-HLN_2023.webp" tvg-id="HLN.us" tvg-country="US" group-title="United States",HLN Headline News
 http://23.237.104.106:8080/USA_HLN/index.m3u8
-#EXTINF:0 tvg-name="Euronews (720p)" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg" tvg-id="Euronews.pl" tvg-country="PL" group-title="Poland",Euronews (720p)
+#EXTINF:0 tvg-name="Euronews PL" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg" tvg-id="Euronews.pl" tvg-country="PL" group-title="Poland",Euronews
+https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
 #EXTINF:0 tvg-name="TVP World" tvg-logo="https://i.imgur.com/lB4MgRI.png" tvg-id="TVPWorld.pl" tvg-country="PL" group-title="Poland",TVP World Ⓢ
 https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
 #EXTINF:0 tvg-name="TVP Info" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/TVP_info_%282024%29.png" tvg-id="TVPInfo.pl" tvg-country="PL" group-title="Poland",TVP Info Ⓢ
