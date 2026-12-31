@@ -1,8 +1,8 @@
 #EXTM3U x-tvg-url="https://www.bevy.be/bevyfiles/slovakia.xml,https://www.bevy.be/bevyfiles/czech.xml,https://iptvx.one/epg/epg.xml.gz,https://iptv-org.github.io/epg/guides/cz/m.tv.sms.cz.epg.xml,https://iptv-org.github.io/epg/guides/cz/tvprofil.com.epg.xml,https://epg.wz.cz/guide.xml,https://www.bevy.be/bevyfiles/unitedkingdom.xml,https://www.bevy.be/bevyfiles/germany.xml,https://www.bevy.be/bevyfiles/unitedstates.xml"
 #EXTVLCOPT--http-reconnect=true
-#EXTINF:0 tvg-name="ČT2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/%C4%8CT1_logo_2012.svg/960px-%C4%8CT1_logo_2012.svg.png" tvg-id="CT1.cz" group-title="Czech Republic",ČT1
+#EXTINF:0 tvg-name="ČT2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/%C4%8CT1_logo_2012.svg/960px-%C4%8CT1_logo_2012.svg.png" tvg-id="CT1.cz" tvg-country="CZ" group-title="Czech Republic",ČT1
 http://88.212.15.50/live/test_ct1_25p/playlist.m3u8
-#EXTINF:0 tvg-name="ČT2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/%C4%8CT2_logo_2012.svg/960px-%C4%8CT2_logo_2012.svg.png" tvg-id="CT2.cz" group-title="Czech Republic",ČT2
+#EXTINF:0 tvg-name="ČT2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/%C4%8CT2_logo_2012.svg/960px-%C4%8CT2_logo_2012.svg.png" tvg-id="CT2.cz" tvg-country="CZ" group-title="Czech Republic",ČT2
 http://88.212.15.50/live/test_ct2_25p/playlist.m3u8
 #EXTINF:0 tvg-name=":1" tvg-logo="https://i.imgur.com/aqVki9i.png" tvg-id="Jednotka.sk" tvg-country="SK" group-title="Slovakia",Jednotka
 http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8
@@ -12,9 +12,13 @@ http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
 https://cdnsk003.panaccess.com/local/Markiza/index.m3u8
 #EXTINF:0 tvg-name="Markíza Klasik" tvg-logo="https://sledovanietv.sk/cache/logos256/markiza_klasik.png" tvg-id="MarkizaKlasik.sk" tvg-country="SK" group-title="Slovakia",Markíza Klasik
 https://cdnsk003.panaccess.com/local/Markiza_Klasik/index.m3u8
-#EXTINF:0 tvg-name="HBO 2 (Poland) (1080p)" tvg-logo="https://i.imgur.com/2e3muOJ.png" tvg-id="HBO2.pl" tvg-country="PL" group-title="Poland",HBO 2 (Poland) (1080p)
+#EXTINF:0 tvg-name="Prima Krimi SK" tvg-logo="https://www.jojgroup.sk/wp-content/uploads/PRIMA-KRIMI-SK-2-scaled.png" tvg-id="PrimaKrimiSK.sk" tvg-country="SK" group-title="Slovakia",Prima Krimi SK
+http://88.212.15.50/live/prima_krimi_avc_25p/playlist.m3u8
+#EXTINF:0 tvg-name="Disney Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-id="DisneyChannel.cz" tvg-country="CZ" group-title="Czech Republic",DisneyChannel.cz
+http://88.212.15.50/live/test_disney/playlist.m3u8
+#EXTINF:0 tvg-name="HBO 2 (Poland) (1080p)" tvg-logo="https://i.imgur.com/2e3muOJ.png" tvg-id="HBO2.pl" tvg-country="PL" group-title="Poland",HBO 2 (Poland)
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
-#EXTINF:0 tvg-name="HBO 3 (Poland) (1080p)" tvg-logo="https://i.imgur.com/3QIHh2V.png" tvg-id="HBO3.pl" tvg-country="PL" group-title="Poland",HBO 3 (Poland) (1080p)
+#EXTINF:0 tvg-name="HBO 3 (Poland) (1080p)" tvg-logo="https://i.imgur.com/3QIHh2V.png" tvg-id="HBO3.pl" tvg-country="PL" group-title="Poland",HBO 3 (Poland)
 http://185.227.34.179:8080/hbo-3-hd/index.m3u8
 #EXTINF:0 tvg-name="TVP Polonia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png" tvg-id="TVPPolonia.pl" tvg-country="PL" group-title="Poland",TVP Polonia Ⓢ
 https://dash2.antik.sk/live/test_tvp_polonia/playlist.m3u8
@@ -65,6 +69,8 @@ https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
 https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
 #EXTINF:0 tvg-name="Now 80s" tvg-logo="https://i.imgur.com/8paz37m.png" tvg-id="Now80s.uk" tvg-country="GB" group-title="UK",Now 80s
 https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8
+#EXTINF:0 tvg-name="HAHA TV" tvg-logo="https://web02.antik.sk/assets/img/channels/b4297a00f6ff2fcb10b7274078550272.svg" tvg-id="HAHATV.sk" tvg-country="SK" group-title="Slovakia",HAHA TV
+https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8
 #EXTINF:0 tvg-name="Смотрим: Честный Детектив" tvg-logo="https://cdn-st3.smotrim.ru/vh/pictures/r/444/241/8.png" tvg-country="RU" group-title="Russia",Смотрим: Честный Детектив
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:0 tvg-name="Россия 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia0.svg/960px-Russia0.svg.png" tvg-id="Russia1.ru" tvg-country="RU" group-title="Russia",Россия 1
@@ -87,3 +93,5 @@ https://sktv-forwarders.7m.pl/get.php?x=CTart
 http://88.212.15.50/live/test_ngc/playlist.m3u8
 #EXTINF:0 tvg-name="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" tvg-id="NationalGeographic.cz" tvg-country="CZ" group-title="Czech Republic",National Geographic
 http://88.212.15.50/live/test_ngc/playlist.m3u8
+#EXTINF:0 tvg-name="Spektrum" tvg-logo="https://i.imgur.com/F5Uosum.png" tvg-id="Spektrum.cz" tvg-country="CZ" group-title="Czech Republic",Spektrum
+http://88.212.15.50/live/test_spektrum/playlist.m3u8
