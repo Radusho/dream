@@ -20,8 +20,22 @@ http://88.212.15.50/live/test_disney/playlist.m3u8
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
 #EXTINF:0 tvg-name="HBO 3 (Poland) (1080p)" tvg-logo="https://i.imgur.com/3QIHh2V.png" tvg-id="HBO3.pl" tvg-country="PL" group-title="Poland",HBO 3 (Poland)
 http://185.227.34.179:8080/hbo-3-hd/index.m3u8
+#EXTINF:0 tvg-name="TV4 (Czwórka Poland)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d4/TV4Polska.png" tvg-id="TV4.pl" tvg-chno="141" tvg-country="PL" group-title="Poland",TV4 (Poland)
+https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd
+#EXTINF:0 tvg-name="Polsat" tvg-logo="https://i.imgur.com/xff6zGN.png" tvg-id="Polsat.pl" tvg-country="PL" group-title="Poland",Polsat
+https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd
+#EXTINF:0 tvg-name="TV Puls" tvg-logo="https://i.imgur.com/gXA7pai.png" tvg-id="TVPuls.pl" tvg-chno="146" tvg-country="PL" group-title="Poland",TV Puls
+https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8
+#EXTINF:0 tvg-name="TV Puls HD" tvg-logo="https://i.imgur.com/gXA7pai.png" tvg-id="TVPuls.pl" tvg-chno="147" tvg-country="PL" group-title="Poland",TV Puls HD
+https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
+#EXTINF:0 tvg-name="TVN" tvg-logo="https://i.imgur.com/PeUsth6.png" tvg-id="TVN.pl" tvg-country="PL" group-title="Poland",TVN
+http://91.226.96.110:5555/tvn/index.m3u8
 #EXTINF:0 tvg-name="TVP Polonia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png" tvg-id="TVPPolonia.pl" tvg-country="PL" group-title="Poland",TVP Polonia Ⓢ
 https://dash2.antik.sk/live/test_tvp_polonia/playlist.m3u8
+#EXTINF:0 tvg-name="TVP Rozrywka" tvg-logo="https://i.imgur.com/05Vx5px.png" tvg-id="TVPRozrywka.pl" tvg-chno="166" tvg-country="PL" group-title="Poland",TVP Rozrywka Ⓢ
+http://185.227.34.179:8080/tvp-rozrywka/index.m3u8
+#EXTINF:0 tvg-name="TVP1" tvg-logo="https://i.imgur.com/ewpSjBs.png" tvg-id="TVP1.pl" tvg-country="PL" group-title="Poland",TVP1
+http://91.226.96.110:5555/tvp1/index.m3u8
 #EXTINF:0 tvg-name="TA3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/ta3-sk.png" tvg-id="TA3.sk" tvg-country="SK" group-title="Slovakia",TA3
 https://sktv.mxnticek.eu/new/stream.php?ch=TA3
 #EXTINF:0 tvg-name="STVR :24" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/rtvs-24-sk.png" tvg-id="RTVS24.sk" tvg-country="SK" group-title="Slovakia",:24
