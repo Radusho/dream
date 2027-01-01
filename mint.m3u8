@@ -109,7 +109,7 @@ https://sktv.mxnticek.eu/new/stream.php?ch=%C5%A0port
 #EXTINF:0 tvg-name="ČT sport" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png" tvg-id="CTSport.cz" tvg-country="CZ" group-title="Czech Republic",ČT sport
 http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 #EXTINF:0 tvg-name="ČT art" tvg-logo="https://i.imgur.com/aNghU1z.png" tvg-id="CTart.cz" tvg-country="CZ" group-title="Czech Republic",ČT art
-https://sktv-forwarders.7m.pl/get.php?x=CTart
+https://sktv.mxnticek.eu/new/stream.php?ch=CTart
 #EXTINF:0 tvg-name="National Geographic Wild" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-id="NationalGeographicWild.cz" tvg-country="CZ" group-title="Czech Republic",National Geographic Wild
 http://88.212.15.50/live/test_ngw/playlist.m3u8
 #EXTINF:0 tvg-name="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" tvg-id="NationalGeographic.cz" tvg-country="CZ" group-title="Czech Republic",National Geographic

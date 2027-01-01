@@ -1,0 +1,12 @@
+Globalny zoznam:
+https://github.com/Free-TV/IPTV/tree/master
+CZ
+https://github.com/Free-TV/IPTV/blob/master/lists/czech_republic.md
+SK
+https://github.com/Free-TV/IPTV/blob/master/lists/slovakia.md
+PL
+https://github.com/Free-TV/IPTV/blob/master/lists/poland.md
+RU
+https://github.com/Free-TV/IPTV/blob/master/lists/russia.md
+HU
+https://github.com/Free-TV/IPTV/blob/master/lists/hungary.md
