@@ -38,7 +38,7 @@ http://185.227.34.179:8080/tvp-rozrywka/index.m3u8
 http://91.226.96.110:5555/tvp1/index.m3u8
 #EXTINF:0 tvg-name="CBS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" tvg-id="CBS.us" tvg-country="US" group-title="USA",CBS
 https://amg01438-amg01438c32-vizio-us-10898.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0 tvg-name="Fox" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" tvg-id="Fox.us" tvg-country="US" group-title="USA",Fox
+#EXTINF:0 tvg-name="Fox 5 (New York)" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" tvg-id="FOX5LocalNewYork.us" tvg-country="US" group-title="USA",Fox 5 New York
 http://23.237.104.27:8080/USA_FOX/index.m3u8
 #EXTINF:0 tvg-name="TA3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/ta3-sk.png" tvg-id="TA3.sk" tvg-country="SK" group-title="Slovakia",TA3
 https://sktv.mxnticek.eu/new/stream.php?ch=TA3
