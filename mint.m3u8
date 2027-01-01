@@ -20,7 +20,7 @@ http://88.212.15.50/live/test_disney/playlist.m3u8
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
 #EXTINF:0 tvg-name="HBO 3 (Poland) (1080p)" tvg-logo="https://i.imgur.com/3QIHh2V.png" tvg-id="HBO3.pl" tvg-country="PL" group-title="Poland",HBO 3 (Poland)
 http://185.227.34.179:8080/hbo-3-hd/index.m3u8
-#EXTINF:0 tvg-name="TV4 (Czwórka Poland)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d4/TV4Polska.png" tvg-id="TV4.pl" tvg-chno="141" tvg-country="PL" group-title="Poland",TV4 (Poland)
+#EXTINF:0 tvg-name="TV4 (Czwórka Poland)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d4/TV4Polska.png" tvg-id="TV4.pl" tvg-country="PL" group-title="Poland",TV4 (Poland)
 https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd
 #EXTINF:0 tvg-name="Polsat" tvg-logo="https://i.imgur.com/xff6zGN.png" tvg-id="Polsat.pl" tvg-country="PL" group-title="Poland",Polsat
 https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd
@@ -32,12 +32,10 @@ https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
 http://91.226.96.110:5555/tvn/index.m3u8
 #EXTINF:0 tvg-name="TVP Polonia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png" tvg-id="TVPPolonia.pl" tvg-country="PL" group-title="Poland",TVP Polonia Ⓢ
 https://dash2.antik.sk/live/test_tvp_polonia/playlist.m3u8
-#EXTINF:0 tvg-name="TVP Rozrywka" tvg-logo="https://i.imgur.com/05Vx5px.png" tvg-id="TVPRozrywka.pl" tvg-chno="166" tvg-country="PL" group-title="Poland",TVP Rozrywka Ⓢ
+#EXTINF:0 tvg-name="TVP Rozrywka" tvg-logo="https://i.imgur.com/05Vx5px.png" tvg-id="TVPRozrywka.pl" tvg-country="PL" group-title="Poland",TVP Rozrywka Ⓢ
 http://185.227.34.179:8080/tvp-rozrywka/index.m3u8
 #EXTINF:0 tvg-name="TVP1" tvg-logo="https://i.imgur.com/ewpSjBs.png" tvg-id="TVP1.pl" tvg-country="PL" group-title="Poland",TVP1
 http://91.226.96.110:5555/tvp1/index.m3u8
-#EXTINF:0 tvg-name="CBS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" tvg-id="CBS.us" tvg-country="US" group-title="USA",CBS
-https://amg01438-amg01438c32-vizio-us-10898.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:0 tvg-name="Fox 5 (New York)" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" tvg-id="FOX5LocalNewYork.us" tvg-country="US" group-title="USA",Fox 5 New York
 http://23.237.104.27:8080/USA_FOX/index.m3u8
 #EXTINF:0 tvg-name="TA3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/ta3-sk.png" tvg-id="TA3.sk" tvg-country="SK" group-title="Slovakia",TA3
@@ -72,6 +70,8 @@ https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=9998400
 https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/9ec16267-b02f-4553-8ced-eb5609a94412/4.m3u8
 #EXTINF:0 tvg-name="LiveNOW from FOX" tvg-logo="https://i.imgur.com/1JnyzHv.png" tvg-id="LiveNOWfromFOX.us" tvg-country="US" group-title="USA",LiveNOW from FOX
 https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
+#EXTINF:0 tvg-name="CBS News 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" tvg-id="CBSNews247.us" group-title="US",CBS News 24/7
+https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
 #EXTINF:0 tvg-name="Deluxe Lounge" tvg-logo="https://i.imgur.com/pgCA35z.png" tvg-id="DeluxeLounge.de" group-title="Germany",Deluxe Lounge
 https://jmp2.uk/stvp-CHAJ0500413A
 #EXTINF:0 tvg-name="Deluxe Music" tvg-logo="https://i.imgur.com/E65GQN9.png" tvg-id="DeluxeMusic.de" group-title="Germany",Deluxe Music
